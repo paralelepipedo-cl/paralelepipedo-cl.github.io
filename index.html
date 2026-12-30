@@ -432,10 +432,12 @@ function vHome(){
     <h1 class="mega">Encuentra a quien te ayude a <span class="hl">aprender</span></h1>
     <p class="lead2">PAES, el ramo que se te complica, ese idioma que siempre quisiste o la guitarra que está juntando polvo. Profes verificados, y tu apoderado tranquilo.</p>
     <form class="sbig" role="search" id="hs"><label for="q" class="sr">¿Qué quieres aprender?</label><svg viewBox="0 0 24 24" aria-hidden="true" class="mag"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><input id="q" name="q" type="search" placeholder="¿Qué quieres aprender?" autocomplete="off"><button class="btn" type="submit">Buscar profe</button></form>
+    <p style="margin-top:14px"><a href="#verificacion" class="ul">Cómo verificamos a los profesores</a></p>
+   </div>
+   <div class="hxa">
     <div class="need" role="group" aria-labelledby="needL"><span id="needL" class="need-l">¿Qué necesitas?</span>${needs.map(([v,l])=>`<button type="button" data-need="${v}" aria-pressed="${v===''}">${l}</button>`).join('')}</div>
     <div class="sugg"><span class="small" style="font-weight:600">Lo más buscado:</span>${['Matemática M2','Inglés','Guitarra','Química'].map(x=>`<button type="button" data-sq="${x}">${x}</button>`).join('')}</div>
     <div class="hactions"><button class="btn org" type="button" data-conv>Conversa gratis con un profe</button><a class="btn sec" href="#explorar">Explorar profes</a></div>
-    <p style="margin-top:14px"><a href="#verificacion" class="ul">Cómo verificamos a los profesores</a></p>
    </div>
    <div class="hxp">
     <article class="bk" aria-label="Ejemplo de tarjeta de reserva">
@@ -1455,6 +1457,9 @@ html.dark .bk-sub{color:#A8A8B0}
 .hd .thm{order:3}
 @media(max-width:640px){.hd .thm{order:1;margin-left:auto;width:40px;height:40px}.hd nav.main{order:2}}
 @media(min-width:641px) and (max-width:1040px){.hd{gap:0;padding-bottom:6px}.hd .thm{order:1;margin-left:auto}.hd nav.main{order:2;width:100%;margin:0 -12px;width:calc(100% + 24px);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.hd nav.main a{flex:none}.hd nav.main::-webkit-scrollbar{display:none}}
+/* PORTADA: filtros y botones a la derecha, bajo la tarjeta (pantallas anchas) */
+@media(min-width:861px){.hxt{grid-column:1;grid-row:1}.hxa{grid-column:1;grid-row:2}.hxp{grid-column:2;grid-row:1 / span 2}.hxg{row-gap:0}}
+@media(min-width:1360px){.hxt{grid-row:1 / span 2}.hxp{grid-row:1;padding-top:0}.hxa{grid-column:2;grid-row:2}.hxa .need{margin-top:24px}.hxg{align-items:start}}
 </style>
 </body>
 </html>
